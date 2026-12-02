@@ -20,7 +20,7 @@
     "@angular/platform-browser-dynamic": "^19.2.25",
     "@angular/router": "^19.2.25",
     "@emailjs/browser": "^4.4.1",
-    "@tailwindcss/postcss": "^4.0.15",
+    "@tailwindcss/postcss": "^4.3.5",
     "flowbite": "^3.1.2",
     "jwt-decode": "^4.0.0",
     "lottie-web": "^5.12.2",
@@ -34,7 +34,7 @@
   },
   "devDependencies": {
     "@angular-devkit/build-angular": "^19.1.7",
-    "@angular/cli": "^19.1.7",
+    "@angular/cli": "^22.3.0",
     "@angular/compiler-cli": "^19.2.25",
     "@types/jasmine": "~5.1.0",
     "jasmine-core": "~5.5.0",
